@@ -1,4 +1,4 @@
-With this task, you can stop an Azure Web App, or one of its slot, using an Azure Resource Manager Service Endpoint.
+With this task, you can invoke yarn.
 
 ## Add the task to your Build or Release Definition
 
