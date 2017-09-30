@@ -24,5 +24,5 @@ By definition, this prerelease extension could introduce breaking changes, or co
 * [Report an issue](https://github.com/geeklearningio/gl-vsts-tasks-yarn/wiki/How-to-Report-an-issue)
 
 ## Tasks included
-
-* **[Yarn](https://github.com/geeklearningio/gl-vsts-tasks-yarn/wiki/Yarn)**: Swap two deployment slots of an Azure Web App
+* **[Yarn installer](https://github.com/geeklearningio/gl-vsts-tasks-yarn/wiki/Yarn-Installer)**: Installs Yarn 
+* **[Yarn](https://github.com/geeklearningio/gl-vsts-tasks-yarn/wiki/Yarn)**: Executes Yarn
