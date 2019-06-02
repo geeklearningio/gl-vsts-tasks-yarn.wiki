@@ -18,3 +18,25 @@ You will find the task in the "Utility" category.
 ### Install Options
 
 * **Production Install** - (Optionnal) If checked, it appends `--production`
+
+### Yaml Build
+
+Using specified feed:
+```yaml
+- task: geeklearningio.gl-vsts-tasks-yarn-dev.yarn-task.Yarn@3
+  displayName: 'Custom Package in Custom Feed Directly Specified'
+  inputs:
+    projectDirectory: src/YarnCustomPackageNoNpmRc
+    arguments: --verbose
+    customRegistry: useFeed
+    customFeed: '00000000-0000-0000-0000-000000000000'
+```
+
+Or using `.npmrc`:
+```yaml
+- task: geeklearningio.gl-vsts-tasks-yarn-dev.yarn-task.Yarn@3
+  displayName: 'Custom Package in Custom Feed Directly Specified'
+  inputs:
+    projectDirectory: src/YarnCustomPackageNoNpmRc
+    arguments: --verbose
+```
