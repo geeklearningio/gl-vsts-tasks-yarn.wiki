@@ -23,7 +23,7 @@ You will find the task in the "Utility" category.
 
 Using specified feed:
 ```yaml
-- task: geeklearningio.gl-vsts-tasks-yarn-dev.yarn-task.Yarn@3
+- task: geeklearningio.gl-vsts-tasks-yarn.yarn-task.Yarn@3
   displayName: 'Custom Package in Custom Feed Directly Specified'
   inputs:
     projectDirectory: src/YarnCustomPackageNoNpmRc
@@ -34,7 +34,7 @@ Using specified feed:
 
 Or using `.npmrc`:
 ```yaml
-- task: geeklearningio.gl-vsts-tasks-yarn-dev.yarn-task.Yarn@3
+- task: geeklearningio.gl-vsts-tasks-yarn.yarn-task.Yarn@3
   displayName: 'Custom Package in Custom Feed Directly Specified'
   inputs:
     projectDirectory: src/YarnCustomPackageNoNpmRc
